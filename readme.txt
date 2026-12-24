@@ -12,6 +12,9 @@ License URI: http://www.gnu.org/licenses/gpl-2.0.html
 The plugin creates a pop-up window with the most popular social media widgets
 
 == Description ==
+
+**This plugin is discontinued.** It is no longer updated or supported.
+
 The plugin creates a pop-up window with the most popular social media widgets.
 
 Available widgets:
