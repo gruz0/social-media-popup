@@ -14,8 +14,8 @@ defined( 'ABSPATH' ) or exit;
  * Plugin Name: Social Media Popup
  * Plugin URI: https://github.com/gruz0/social-media-popup
  * Description: The plugin creates a pop-up window with the most popular social media widgets
- * Author: Alexander Kadyrov
- * Author URI: http://gruz0.ru/
+ * Author: Alex Kadyrov
+ * Author URI: https://alexkadyrov.com
  * Text Domain: social-media-popup
  * Version: 0.7.6
  * License: GPL2
